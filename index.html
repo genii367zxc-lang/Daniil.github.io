@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vampires Will Never Hurt You</title>
+    <title>My Chemical Romance</title>
     <style>
         * {
             margin: 0;
@@ -24,96 +24,62 @@
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
-            background-color: #000; /* Черный фон на всякий случай */
+            background-color: #000;
 
             font-family: 'Arial', sans-serif;
             padding: 40px 20px;
         }
 
-        .lyrics-container {
+        .content-container {
             max-width: 900px;
         }
 
-        .lyrics {
-            color: #ffffff;          /* Белый текст */
-            font-weight: 900;        /* Максимально жирный шрифт */
-            font-size: 1.8rem;
+        .story-text {
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 1.3rem;
             line-height: 1.8;
             text-align: center;
-            white-space: pre-line;   /* Сохраняет переносы строк */
+            white-space: pre-line;
             
-            /* Свечение текста: белое с легким бордовым отливом */
+            /* Свечение текста в стиле MCR */
             text-shadow: 
-                0 0 10px rgba(255, 255, 255, 0.6),
-                0 0 20px rgba(139, 0, 0, 0.8),
-                0 0 30px rgba(139, 0, 0, 0.6);
+                0 0 10px rgba(255, 255, 255, 0.5),
+                0 0 20px rgba(139, 0, 0, 0.7),
+                0 0 30px rgba(139, 0, 0, 0.5);
+        }
+
+        /* Стиль для ссылок, чтобы они выделялись на фоне */
+        .story-text a {
+            color: #ff6b6b; /* Светло-красный, чтобы было видно на черном */
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+
+        .story-text a:hover {
+            color: #ffffff; /* При наведении становится белым */
         }
 
         /* Адаптивность для телефонов */
         @media (max-width: 600px) {
-            .lyrics {
-                font-size: 1.2rem;
+            .story-text {
+                font-size: 1rem;
                 line-height: 1.6;
             }
         }
     </style>
 </head>
 <body>
-    <div class="lyrics-container">
-        <p class="lyrics">
-          Vampires Will Never Hurt You
-And if they get me and the sun goes down into the ground
-And if they get me take this spike to my heart and
-And if they get me and the sun goes down
-And if they get me take this spike and
-You put the spike in my heart
-And if the sun comes up will it tear the skin right off our bones
-And then as razor sharp white teeth rip out our necks i saw you there
-Someone get me to the doctor, someone get me to a church
-Where they can pump this venom gaping hole
-And you must keep your soul like a secret in your throat
-And if they come and get me
-What if you put the spike in my heart
-And if they get me and the sun goes down
-And if they get me take this spike and
-(Come on!)
-Can you take this spike?
-Will it fill our hearts with thoughts of endless
-Night time sky
-Can you take this spike?
-Will it wash away this jet black feeling?
-And now the nightclub sets the stage for this they come in pairs she said
-We’ll shoot back holy water like cheap whiskey they’re always there
-Someone get me to the doctor, and someone call the nurse
-And someone buy me roses, and someone burn the church
-We’re hanging out with corpses, and driving in this hearse
-And someone save my soul tonight, please save my soul
-Can you take this spike?
-Will it fill our hearts with thoughts of endless
-Night time sky
-Can you take this spike?
-Will it wash away this jet black now?
-(Come on!)
-And as these days watch over time, and as these days watch over time
-And as these days watch over us tonight
-I’ll never let them, i’ll never let them
-I’ll never let them hurt you not tonight
-I’ll never let them, i can’t forget them
-I’ll never let them hurt you, i promise
-Struck down, before our prime
-Before, you got off the floor
-Can you stake my heart? can you stake my heart?
-Can you stake my heart? can you stake my heart?
-(and these thoughts of endless night
-Bring us back into the light
-And this venom from my heart)
-Can you stake my heart? can you stake my heart?
-(and these thoughts of endless night
-Bring us back into the light
-Kill this venom from my heart)
-Can you stake me before the sun goes down?
+    <div class="content-container">
+        <p class="story-text">
+            <a href="https://ru.wikipedia.org/wiki/My_Chemical_Romance" target="_blank">My Chemical Romance</a> — американская рок-группа, которая стала голосом поколения для миллионов подростков в 2000-х, превратив боль и тревогу в грандиозные театральные спектакли.
+
+            История началась в 2001 году в Нью-Джерси. Толчком послужили трагические события <a href="https://ru.wikipedia.org/wiki/Террористические_акты_11_сентября_2001_года" target="_blank">11 сентября</a>: Джерард Уэй, ставший свидетелем крушения башен, решил, что больше не может тратить время впустую, и вместе с братом Майки основал группу. Название, придуманное Майки, отсылало к книге Ирвина Уэлша «Экстази».
+
+            Прорыв случился в 2006 году с выходом концептуального альбома <a href="https://www.youtube.com/watch?v=RRKJiM9Njr8" target="_blank">«The Black Parade»</a>. Это была настоящая рок-опера о смерти пациента от рака, а сценические образы музыкантов (траурные марши, грим) сделали их иконой эмо-культуры. Однако после альбома «Danger Days» в 2013 году группа неожиданно распалась.
+
+            Фанатам пришлось ждать шесть лет, но в 2019 году My Chemical Romance триумфально вернулись на сцену, доказав, что их «химический роман» с публикой далеко не закончен.
         </p>
-        <img src="band.jpg" alt="Фото группы" class="band-photo">
     </div>
 </body>
 </html>
