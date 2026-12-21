@@ -4,3 +4,93 @@
       <a href="page3.html">Страница 3 </a>
       <a href="page4.html">Страница 4 </a>
 </nav>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Первые альбомы — My Chemical Romance</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-image: url('bats.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #000;
+            font-family: 'Arial', sans-serif;
+            padding: 40px 20px;
+            padding-top: 100px;
+        }
+        .content-container {
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .page-text {
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            text-align: center;
+            white-space: pre-line;
+            text-shadow: 
+                0 0 10px rgba(255, 255, 255, 0.5),
+                0 0 20px rgba(139, 0, 0, 0.7),
+                0 0 30px rgba(139, 0, 0, 0.5);
+        }
+        .page-text a {
+            color: #ff6b6b;
+            text-decoration: underline;
+        }
+        .page-text a:hover { color: #ffffff; }
+        .menu {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.7);
+            padding: 12px 25px;
+            border-radius: 30px;
+            z-index: 1000;
+            display: flex;
+            gap: 20px;
+            box-shadow: 0 0 15px rgba(139, 0, 0, 0.8);
+        }
+        .menu a {
+            color: #ff6b6b;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        .menu a:hover { color: #ffffff; }
+        @media (max-width: 600px) {
+            .page-text { font-size: 1rem; }
+            .menu { flex-wrap: wrap; justify-content: center; padding: 10px 15px; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="menu">
+        <a href="index.html">Главная</a>
+        <a href="page2.html">Первые альбомы</a>
+        <a href="page3.html">Black Parade</a>
+        <a href="page4.html">Danger Days</a>
+    </nav>
+
+    <div class="content-container">
+        <p class="page-text">
+            Дебютный альбом <a href="https://ru.wikipedia.org/wiki/I_Brought_You_My_Bullets,_You_Brought_Me_Your_Love" target="_blank">«I Brought You My Bullets, You Brought Me Your Love»</a> вышел в 2002 году. Записанный на скромный бюджет, он сразу задал тон: мрачные истории о влюблённых вампирах и преступниках, сырой панк-звук и характерный «надрывный» вокал Джерарда Уэя. Пластинка не стала хитом, но заложила фундамент для всего, что случилось дальше.
+
+            Второй альбом, <a href="https://ru.wikipedia.org/wiki/Three_Cheers_for_Sweet_Revenge" target="_blank">«Three Cheers for Sweet Revenge»</a> (2004), превратил группу в звёзд. Это концептуальная история о бандите, который заключает сделку с дьяволом, чтобы вернуть любимую. Именно с него начался массовый успех: клипы «I'm Not Okay (I Promise)» и «Helena» крутились на MTV, а альбом разошёлся миллионными тиражами. Группа стала одним из главных голосов эмо-сцены середины 2000-х.
+        </p>
+    </div>
+</body>
+</html>
