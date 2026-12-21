@@ -17,77 +17,194 @@
             justify-content: center;
             align-items: center;
             text-align: center;
-
-            /* Твой фон с летучими мышами */
             background-image: url('bats.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
             background-color: #000;
-
             font-family: 'Arial', sans-serif;
             padding: 40px 20px;
+            padding-top: 100px;
+        }
+
+        /* Меню */
+        .menu {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.75);
+            padding: 12px 25px;
+            border-radius: 30px;
+            z-index: 1000;
+            display: flex;
+            gap: 20px;
+            box-shadow: 0 0 15px rgba(139, 0, 0, 0.8);
+        }
+
+        .menu a {
+            color: #ff6b6b;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .menu a:hover,
+        .menu a.active {
+            color: #ffffff;
         }
 
         .content-container {
             max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
-        .story-text {
+        .page-text {
             color: #ffffff;
             font-weight: 900;
-            font-size: 1.3rem;
+            font-size: 1.25rem;
             line-height: 1.8;
             text-align: center;
             white-space: pre-line;
-            
-            /* Свечение текста в стиле MCR */
-            text-shadow: 
+            text-shadow:
                 0 0 10px rgba(255, 255, 255, 0.5),
                 0 0 20px rgba(139, 0, 0, 0.7),
                 0 0 30px rgba(139, 0, 0, 0.5);
         }
 
-        /* Стиль для ссылок, чтобы они выделялись на фоне */
-        .story-text a {
-            color: #ff6b6b; /* Светло-красный, чтобы было видно на черном */
+        .page-text a {
+            color: #ff6b6b;
             text-decoration: underline;
-            transition: color 0.3s ease;
         }
 
-        .story-text a:hover {
-            color: #ffffff; /* При наведении становится белым */
+        .page-text a:hover {
+            color: #ffffff;
         }
 
-        /* Адаптивность для телефонов */
+        /* Картинка внизу */
+        .bottom-image {
+            display: block;
+            margin: 40px auto 0;
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 25px rgba(139, 0, 0, 0.9);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Скрытые страницы */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
         @media (max-width: 600px) {
-            .story-text {
+            .page-text {
                 font-size: 1rem;
                 line-height: 1.6;
+            }
+            .menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 10px 15px;
+                gap: 10px;
+            }
+            .bottom-image {
+                max-width: 100%;
+                margin-top: 30px;
             }
         }
     </style>
 </head>
 <body>
-    <!-- Навигационное меню -->
-<nav class="menu">
-    <a href="index.html">Главная</a>
-    <a href="page2.html">Страница 2</a>
-    <a href="page3.html">Страница 3</a>
-    <a href="page4.html">Страница 4</a>
-</nav>
+
+    <!-- Меню -->
+    <nav class="menu">
+        <a onclick="showPage('page1')" class="active">Главная</a>
+        <a onclick="showPage('page2')">Первые альбомы</a>
+        <a onclick="showPage('page3')">Black Parade</a>
+        <a onclick="showPage('page4')">Danger Days</a>
+    </nav>
+
     <div class="content-container">
-        <p class="story-text">
-            <a href="https://ru.wikipedia.org/wiki/My_Chemical_Romance" target="_blank">My Chemical Romance</a> — американская рок-группа, которая стала голосом поколения для миллионов подростков в 2000-х, превратив боль и тревогу в грандиозные театральные спектакли.
 
-            История началась в 2001 году в Нью-Джерси. Толчком послужили трагические события <a href="https://ru.wikipedia.org/wiki/Террористические_акты_11_сентября_2001_года" target="_blank">11 сентября</a>: Джерард Уэй, ставший свидетелем крушения башен, решил, что больше не может тратить время впустую, и вместе с братом Майки основал группу. Название, придуманное Майки, отсылало к книге Ирвина Уэлша «Экстази».
+        <!-- Страница 1: Главная -->
+        <div id="page1" class="page active">
+            <p class="page-text">
+                <a href="https://ru.wikipedia.org/wiki/My_Chemical_Romance" target="_blank">My Chemical Romance</a> — американская рок-группа, которая стала голосом поколения для миллионов подростков в 2000-х, превратив боль и тревогу в грандиозные театральные спектакли.
 
-            Прорыв случился в 2006 году с выходом концептуального альбома <a href="https://www.youtube.com/watch?v=RRKJiM9Njr8" target="_blank">«The Black Parade»</a>. Это была настоящая рок-опера о смерти пациента от рака, а сценические образы музыкантов (траурные марши, грим) сделали их иконой эмо-культуры. Однако после альбома «Danger Days» в 2013 году группа неожиданно распалась.
+                История началась в 2001 году в Нью-Джерси. Толчком послужили трагические события <a href="https://ru.wikipedia.org/wiki/Террористические_акты_11_сентября_2001_года" target="_blank">11 сентября</a>: Джерард Уэй, ставший свидетелем крушения башен, решил, что больше не может тратить время впустую, и вместе с братом Майки основал группу. Название, придуманное Майки, отсылало к книге Ирвина Уэлша «Экстази».
 
-            Фанатам пришлось ждать шесть лет, но в 2019 году My Chemical Romance триумфально вернулись на сцену, доказав, что их «химический роман» с публикой далеко не закончен.
-        </p>
+                Прорыв случился в 2006 году с выходом концептуального альбома <a href="https://www.youtube.com/watch?v=RRKJiM9Njr8" target="_blank">«The Black Parade»</a>. Это была настоящая рок-опера о смерти пациента от рака, а сценические образы музыкантов (траурные марши, грим) сделали их иконой эмо-культуры. Однако после альбома «Danger Days» в 2013 году группа неожиданно распалась.
+
+                Фанатам пришлось ждать шесть лет, но в 2019 году My Chemical Romance триумфально вернулись на сцену, доказав, что их «химический роман» с публикой далеко не закончен.
+            </p>
             <img src="band.jpg" alt="My Chemical Romance" class="bottom-image">
+        </div>
+
+        <!-- Страница 2: Первые альбомы -->
+        <div id="page2" class="page">
+            <p class="page-text">
+                Дебютный альбом <a href="https://ru.wikipedia.org/wiki/I_Brought_You_My_Bullets,_You_Brought_Me_Your_Love" target="_blank">«I Brought You My Bullets, You Brought Me Your Love»</a> вышел в 2002 году. Записанный на скромный бюджет, он сразу задал тон: мрачные истории о влюблённых вампирах и преступниках, сырой панк-звук и характерный «надрывный» вокал Джерарда Уэя. Пластинка не стала хитом, но заложила фундамент для всего, что случилось дальше.
+
+                Второй альбом, <a href="https://ru.wikipedia.org/wiki/Three_Cheers_for_Sweet_Revenge" target="_blank">«Three Cheers for Sweet Revenge»</a> (2004), превратил группу в звёзд. Это концептуальная история о бандите, который заключает сделку с дьяволом, чтобы вернуть любимую. Именно с него начался массовый успех: клипы «I'm Not Okay (I Promise)» и «Helena» крутились на MTV, а альбом разошёлся миллионными тиражами. Группа стала одним из главных голосов эмо-сцены середины 2000-х.
+            </p>
+            <img src="band.jpg" alt="My Chemical Romance" class="bottom-image">
+        </div>
+
+        <!-- Страница 3: The Black Parade -->
+        <div id="page3" class="page">
+            <p class="page-text">
+                <a href="https://ru.wikipedia.org/wiki/The_Black_Parade" target="_blank">«The Black Parade»</a> вышел 23 октября 2006 года и стал третьим студийным альбомом группы. Это полноценная рок-опера: главный герой, именуемый Пациентом, умирает от рака и вспоминает свою жизнь, пока за ним приходит смерть в облике Чёрного парада .
+
+                Альбом продюсировал Роб Кавалло, известный по работе с Green Day. Группа отказалась от привычного поп-панка в пользу грандиозных аранжировок, хоров, духовых и театральных приёмов. В записи приняла участие Лайза Миннелли — она поёт в песне «Mama» .
+
+                Именно с этого альбома вышел главный гимн группы — «Welcome to the Black Parade». Песня возглавила чарты, а клип, где Джерард Уэй предстаёт в образе «Пациента» в больничной рубашке, стал культовым . Альбом получил тройную платину и до сих пор считается одной из самых амбициозных рок-записей 2000-х .
+            </p>
+            <img src="band.jpg" alt="My Chemical Romance" class="bottom-image">
+        </div>
+
+        <!-- Страница 4: Danger Days и реюнион -->
+        <div id="page4" class="page">
+            <p class="page-text">
+                Четвёртый альбом <a href="https://ru.wikipedia.org/wiki/Danger_Days:_The_True_Lives_of_the_Fabulous_Killjoys" target="_blank">«Danger Days: The True Lives of the Fabulous Killjoys»</a> вышел в 2010 году. Группа резко сменила курс: вместо мрачной готики и траурных маршей — яркий, неоновый, панк-футуризм и комиксовая история о «Killjoys» в пустыне. Звук стал легче и электроннее, а образы — цветными. Фанаты приняли альбом неоднозначно, но со временем он получил статус культового.
+
+                В 2013 году группа неожиданно объявила о распаде. Последний концерт состоялся в мае 2012 года на фестивале Bamboozle . Участники разошлись по сольным проектам, а фанаты остались ждать.
+
+                Ожидание длилось семь лет. В октябре 2019 года My Chemical Romance анонсировали возвращение, а 20 декабря 2019 года сыграли первый концерт в Лос-Анджелесе в зале Shrine Expo Hall . Сет-лист включал хиты всех эпох — от «I'm Not Okay (I Promise)» до «Welcome to the Black Parade» . Концерт прошёл с аншлагом, а среди зрителей была даже Холзи, назвавшая вечер «лучшим в своей жизни» . Группа доказала: их «химический роман» с публикой продолжается.
+            </p>
+            <img src="band.jpg" alt="My Chemical Romance" class="bottom-image">
+        </div>
+
     </div>
+
+    <script>
+        function showPage(pageId) {
+            // Скрыть все страницы
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            // Показать выбранную
+            document.getElementById(pageId).classList.add('active');
+
+            // Обновить активную ссылку в меню
+            document.querySelectorAll('.menu a').forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Прокрутить наверх
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
 </body>
 </html>
